@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width">
+  <title>Tic Tac Toe</title>
+</head>
+    <body>
+        <div class="game-container">
+            <div class="header">
+                <a href="index.html"><div class="icons game-start">
+                <div class="img_x">
+                <img src="assets/icon-x.svg" alt="X" width="30px" height="30px"></div>
+                <div class="img_o">
+                <img src="assets/icon-o.svg" alt="O" width="30px" height="30px"></div>
+                </div>
+                </a>
+
+                <div class="turn-indicator">
+                    <div class="turn-indicator__text mark_title"><img src="assets/Oval Copy.svg" alt="" class="turn__img">TURN</div>
+                   <a href="game_start.html"> <button class="restart-btn"><img src="assets/restart.svg"></button></a>
+                </div>
+            </div>
+
+            <div class="game-board">
+                <div class="game-board__block"></div>
+                <div class="game-board__block"><img src="assets/icon-x.svg" alt=""></div>
+                <div class="game-board__block"><img src="assets/icon-o.svg" alt="" class="game-board__img"></div>
+                <div class="game-board__block"><img src="assets/icon-x.svg" alt="" class="game-board__img"></div>
+                <div class="game-board__block game-board__o_win"><img src="assets/o.svg" alt="" class="game-board__img"></div>
+                <div class="game-board__block"><img src="assets/icon-x.svg" alt="" class="game-board__img"></div>
+                <div class="game-board__block"></div>
+                <div class="game-board__block"><img src="assets/icon-o.svg" alt="" class="game-board__img"></div>
+                <div class="game-board__block"><img src="assets/icon-x.svg" alt=""></div>
+            </div>
+            <div class="scoreboard">
+                <div class="score x">
+                    <p class="score__name">X (YOU)</p>
+                    <h2 class="score__value">14</h2>
+                </div>
+                <div class="score ties">
+                    <p class="score__name">TIES</p>
+                    <h2 class="score__value">32</h2>
+                </div>
+                <div class="score o">                    
+                    <p class="score__name">O (CPU)</p>
+                    <h2 class="score__value">11</h2></div>
+            </div>
+        </div>
+
+        <div class="overlay">
+            <div class="overlay__content">
+            <p class="overlay__title overlay__restart">round tied</p>
+            <div class="overlay__btns">
+                <a href="#"><button class="overlay__btn overlay__btn--quit  ">quit</button></a>
+                <a href="index.html"><button class="overlay__btn overlay__btn--next">next round</button></a>
+                </div>
+        </div>
+    </body>
